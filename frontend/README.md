@@ -15,3 +15,10 @@ This directory contains sample integration code for common third-party services.
 - All examples are based on TypeScript and React
 - You need to configure the corresponding third-party service accounts first
 - Please test carefully before using in production environment
+
+
+Navigate to the frontend directory: 
+## cd frontend
+Install project dependencies : npm install
+▶️ Run the development server :
+ ## npm run dev
